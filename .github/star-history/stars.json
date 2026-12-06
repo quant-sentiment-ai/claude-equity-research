@@ -1,9 +1,9 @@
 {
   "repo": "quant-sentiment-ai/claude-equity-research",
   "generated_from": "GET /repos/{owner}/{repo}/stargazers (collaborator access)",
-  "total": 774,
+  "total": 776,
   "first_star": "2025-09-10T18:30:33Z",
-  "last_star": "2026-12-03T13:40:28Z",
+  "last_star": "2026-12-05T21:58:04Z",
   "series": [
     {
       "date": "2025-09-10",
@@ -1804,6 +1804,14 @@
     {
       "date": "2026-12-03",
       "stars": 774
+    },
+    {
+      "date": "2026-12-04",
+      "stars": 774
+    },
+    {
+      "date": "2026-12-05",
+      "stars": 776
     }
   ]
 }
